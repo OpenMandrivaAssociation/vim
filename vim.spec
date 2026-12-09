@@ -21,7 +21,7 @@
 Summary: The VIM editor
 URL: https://www.vim.org/
 Name: vim
-Version:	9.2.1491
+Version:	9.2.1499
 Release:	1
 License: Vim and MIT
 Group:		Applications/Editors
