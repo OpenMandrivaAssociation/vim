@@ -25,7 +25,7 @@ Version:	9.2.1523
 Release:	1
 License: Vim and MIT
 Group:		Applications/Editors
-Source0: https://github.com/vim/vim/archive/v%{version}.tar.gz
+Source0: https://github.com/vim/vim/archive/v%{version}/%{name}-%{version}.tar.gz
 Source5: vimrc
 Source7: gvim16.png
 Source8: gvim32.png
